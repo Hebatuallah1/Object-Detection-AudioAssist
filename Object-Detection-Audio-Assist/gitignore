@@ -1,0 +1,6 @@
+__pycache__/
+*.weights
+*.cfg
+*.names
+.env
+.DS_Store
